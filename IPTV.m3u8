@@ -1,0 +1,57 @@
+#EXTM3U
+#EXTINF:-1 group-title="上海移動 IPv6",上海新聞綜合 01｜上海移動 IPv6
+http://[2409:8087:1e01:20::3]/PLTV/11/224/3221226136/1.m3u8
+#EXTINF:-1 group-title="上海移動 IPv6",上海新聞綜合 02｜上海移動 IPv6
+http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001014/index.m3u8?
+#EXTINF:-1 group-title="上海移動 IPv6",上海新聞綜合 03｜上海移動 IPv6
+http://[2409:8087:1e01:23::10]:8112/000000001000/5000000011000031110/1.m3u8?channel-id=bestzb&Contentid=5000000011000031110&livemode=1&stbId=m
+#EXTINF:-1 group-title="移動 IPv4",上海新聞綜合 04｜移動 IPv4
+http://183.207.255.188/live/program/live/xwzhhd/4000000/mnf.m3u8
+#EXTINF:-1 group-title="移動 IPv4",上海新聞綜合 05｜移動 IPv4
+http://112.25.48.68/live/program/live/xwzhhd/4000000/mnf.m3u8
+#EXTINF:-1 group-title="移動 IPv4",上海新聞綜合 06｜移動 IPv4
+http://111.26.225.22/PLTV/2/224/3221225487/index.m3u8
+#EXTINF:-1 group-title="移動 IPv4",上海新聞綜合 07｜移動 IPv4
+http://117.161.12.124/live/program/live/xwzhhd8m/8000000/mnf.m3u8?
+#EXTINF:-1 group-title="移動 IPv4",上海新聞綜合 08｜移動 IPv4
+http://111.40.196.27:443/0000000000001000/5000000011000031110/index.m3u8?
+#EXTINF:-1 group-title="移動 IPv4",上海新聞綜合 09｜移動 IPv4
+http://39.135.248.135/huaweicdn.hb.chinamobile.com/PLTV/2510088/224/3221225973/3.m3u8
+#EXTINF:-1 group-title="移動 IPv4",上海新聞綜合 10｜移動 IPv4
+http://39.135.253.53/hwcdntest.hb.chinamobile.com/PLTV/88888888/224/3221225973/3.m3u8
+#EXTINF:-1 group-title="移動 IPv4",上海新聞綜合 11｜移動 IPv4
+http://39.135.253.53/hwcdntest.hb.chinamobile.com/PLTV/88888888/224/3221226135/1.m3u8
+#EXTINF:-1 group-title="移動 ITV 域名",上海新聞綜合 12｜移動 ITV 域名
+http://gslbserv.itv.cmvideo.cn/5000000011000031110/1.m3u8?
+#EXTINF:-1 group-title="移動 ITV 域名",上海新聞綜合 13｜移動 ITV 域名
+http://gslbserv.itv.cmvideo.cn/5000000011000031110/1.m3u8?channel-id=bestzb&Contentid=5000000011000031110&livemode=1&stbId=3
+#EXTINF:-1 group-title="移動 ITV 域名",上海新聞綜合 14｜移動 ITV 域名
+http://gslbservzqhsw.itv.cmvideo.cn/5000000011000031110/1.m3u8?channel-id=bestzb&Contentid=5000000011000031110&livemode=1&stbId=3
+#EXTINF:-1 group-title="移動 ITV 域名",上海新聞綜合 15｜移動 ITV 域名
+http://zteres.sn.chinamobile.com:6060/000000001000/5000000011000031110/index.m3u8?
+#EXTINF:-1 group-title="移動 ITV 域名",上海新聞綜合 16｜移動 ITV 域名
+http://huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221225973/3.m3u8
+#EXTINF:-1 group-title="其他省份移動 IPv6",上海新聞綜合 17｜其他省份移動 IPv6
+http://[2409:8087:7001:20:1000::88]:6610/000000001000/5000000011000031110/index.m3u8?
+#EXTINF:-1 group-title="其他省份移動 IPv6",上海新聞綜合 18｜其他省份移動 IPv6
+http://[2409:8087:5e00:24::1e]:6060/000000001000/5000000011000031110/1.m3u8?
+#EXTINF:-1 group-title="其他省份移動 IPv6",上海新聞綜合 19｜其他省份移動 IPv6
+http://[2409:8087:5e00:24::2d]:6610/000000001000/1/5000000011000031110/index.m3u8?
+#EXTINF:-1 group-title="其他省份移動 IPv6",上海新聞綜合 20｜其他省份移動 IPv6
+http://[2409:8087:5e20:24::d]:6610/000000001000/0/index.m3u8?channel-id=bestzb&Contentid=5000000011000031110&livemode=1&stbId=ace
+#EXTINF:-1 group-title="百視通及第三方備用",上海新聞綜合 21｜百視通及第三方備用
+http://140.207.241.2:8080/live/program/live/xwzhhd/4000000/mnf.m3u8
+#EXTINF:-1 group-title="百視通及第三方備用",上海新聞綜合 22｜百視通及第三方備用
+http://140.207.241.3:8080/live/program/live/xwzhhd/4000000/mnf.m3u8
+#EXTINF:-1 group-title="百視通及第三方備用",上海新聞綜合 23｜百視通及第三方備用
+http://shbu.live.bestvcdn.com.cn:8080/live/program/live/xwzhhd/4000000/mnf.m3u8
+#EXTINF:-1 group-title="百視通及第三方備用",上海新聞綜合 24｜百視通及第三方備用
+http://219.151.31.38/liveplay-kk.rtxapp.com/live/program/live/xwzhhd/4000000/mnf.m3u8
+#EXTINF:-1 group-title="百視通及第三方備用",上海新聞綜合 25｜百視通及第三方備用
+http://bp-livetytv.bestv.cn/ch/bestvxwzh.m3u8
+#EXTINF:-1 group-title="百視通及第三方備用",上海新聞綜合 26｜百視通及第三方備用
+http://itv.uat.news/TVOD/5000000011000031110/bestzb/index.m3u8
+#EXTINF:-1 group-title="百視通及第三方備用",上海新聞綜合 27｜百視通及第三方備用
+http://34.81.243.214:50001/TVOD/5000000011000031110/bestzb/index.m3u8
+#EXTINF:-1 group-title="百視通及第三方備用",上海新聞綜合 28｜百視通及第三方備用
+https://zby.130519.xyz/PLTV/11/224/3221226136/index.m3u8
